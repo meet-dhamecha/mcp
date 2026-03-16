@@ -1,0 +1,20 @@
+[project]
+name = "mcp-gemini-server"
+version = "0.1.0"
+description = "MCP server for Gemini API with file management"
+requires-python = ">=3.9"
+dependencies = [
+    "mcp>=0.1.0",
+    "google-generativeai>=0.3.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=22.0.0",
+    "mypy>=0.990",
+]
+
+[tool.setuptools]
+packages = ["mcp_server"]

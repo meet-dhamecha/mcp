@@ -1,0 +1,82 @@
+[
+  {
+    "role": "user",
+    "content": "hii"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello! How are you doing today? Is there anything I can help you with?"
+  },
+  {
+    "role": "user",
+    "content": "2+2"
+  },
+  {
+    "role": "assistant",
+    "content": "2 + 2 = 4\n\nIs there anything else you'd like to calculate or any other questions I can help you with?"
+  },
+  {
+    "role": "user",
+    "content": "2+2 * 9"
+  },
+  {
+    "role": "assistant",
+    "content": "2 + 2 * 9 = **20**\n\nHere's how it breaks down:\n- First, multiplication: 2 * 9 = 18\n- Then, addition: 2 + 18 = 20\n\n(This follows the order of operations where multiplication is performed before addition)"
+  },
+  {
+    "role": "user",
+    "content": "2+2"
+  },
+  {
+    "role": "assistant",
+    "content": "2 + 2 = **4**\n\nIs there anything else you'd like help with?"
+  },
+  {
+    "role": "user",
+    "content": "what is my last question >"
+  },
+  {
+    "role": "assistant",
+    "content": "Your last question before this one was \"2+2\" (which equals 4).\n\nBefore that, you asked \"2+2 * 9\" (which equals 20)."
+  },
+  {
+    "role": "user",
+    "content": "give me my last all of the questions"
+  },
+  {
+    "role": "assistant",
+    "content": "Here are all of your questions in order:\n\n1. \"hii\"\n2. \"2+2\"\n3. \"2+2 * 9\"\n4. \"2+2\"\n5. \"what is my last question >\"\n6. \"give me my last all of the questions\"\n\nIs there anything else you'd like to know?"
+  },
+  {
+    "role": "user",
+    "content": "3+3"
+  },
+  {
+    "role": "assistant",
+    "content": "3 + 3 = **6**\n\nIs there anything else you'd like to calculate or ask?"
+  },
+  {
+    "role": "user",
+    "content": "no"
+  },
+  {
+    "role": "assistant",
+    "content": "Alright! Feel free to reach out if you need help with anything else later. Have a great day! 😊"
+  },
+  {
+    "role": "user",
+    "content": "3+3"
+  },
+  {
+    "role": "assistant",
+    "content": "3 + 3 = **6**\n\nIs there anything else I can help you with?"
+  },
+  {
+    "role": "user",
+    "content": "give me all of my last questions"
+  },
+  {
+    "role": "assistant",
+    "content": "Here are all of your questions in order:\n\n1. \"hii\"\n2. \"2+2\"\n3. \"2+2 * 9\"\n4. \"2+2\"\n5. \"what is my last question >\"\n6. \"give me my last all of the questions\"\n7. \"3+3\"\n8. \"no\"\n9. \"3+3\"\n10. \"give me all of my last questions\"\n\nIs there anything else you'd like to know?"
+  }
+]
